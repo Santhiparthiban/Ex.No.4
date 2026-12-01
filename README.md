@@ -393,4 +393,5 @@ This experiment successfully demonstrated seven prompting techniques for an AI-b
 
 Based on the evaluation using reasoning, correctness and token usage, ChatGPT achieved the highest illustrative score. This experiment shows that effective prompt engineering helps improve AI responses and supports the development of smart manufacturing systems.
 
-# Result: The various types of Prompts are executed successfully with generated the report.
+# Result: 
+The various types of Prompts are executed successfully with generated the report.
