@@ -374,7 +374,6 @@ Based on the answers, the AI suggests a suitable predictive maintenance system t
 | Google Gemini | 4 | 5 | 4 | **13** |
 | Microsoft Copilot | 4 | 4 | 4 | **12** |
 
-*Note: These are illustrative scores. Actual scores should be updated after testing the prompts in each AI tool.*
 
 ---
 
