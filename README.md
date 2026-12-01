@@ -18,7 +18,7 @@ Graph Prompting
 
 Active Prompting 
 
-# Use Case: AI-Based Smart Manufacturing Automation System
+## Use Case: AI-Based Smart Manufacturing Automation System
 
 ## Scenario
 
@@ -196,7 +196,7 @@ This helps the company reduce downtime and improve production efficiency.
 
 ---
 
-# Outputs for Each Prompting Technique
+## Outputs for Each Prompting Technique
 
 ## 1. Zero-shot Prompting
 
@@ -342,7 +342,7 @@ Based on the answers, the AI suggests a suitable predictive maintenance system t
 
 ---
 
-# Comparison with Different AI Tools
+## Comparison with Different AI Tools
 
 | Prompt Type | ChatGPT | Google Gemini | Microsoft Copilot |
 |---|---|---|---|
@@ -356,7 +356,7 @@ Based on the answers, the AI suggests a suitable predictive maintenance system t
 
 ---
 
-# Evaluation Method – Rubrics
+## Evaluation Method – Rubrics
 
 ## Evaluation Criteria
 
@@ -378,7 +378,7 @@ Based on the answers, the AI suggests a suitable predictive maintenance system t
 
 ---
 
-# Result Analysis
+## Result Analysis
 
 - **ChatGPT** generated logical, accurate and well-structured responses for all seven prompting techniques.
 - **Google Gemini** provided technically correct answers with good explanations and consistency.
@@ -387,11 +387,11 @@ Based on the answers, the AI suggests a suitable predictive maintenance system t
 
 ---
 
-# Conclusion
+## Conclusion
 
 This experiment successfully demonstrated seven prompting techniques for an AI-based Smart Manufacturing Automation System. Zero-shot prompting generated answers without examples, few-shot prompting improved consistency using examples, Chain of Thought prompting provided step-by-step explanations, Persona Pattern generated expert-level responses, Reverse Prompting generated suitable prompts from expected outputs, Graph Prompting represented the workflow visually, and Active Prompting collected additional information before providing solutions.
 
 Based on the evaluation using reasoning, correctness and token usage, ChatGPT achieved the highest illustrative score. This experiment shows that effective prompt engineering helps improve AI responses and supports the development of smart manufacturing systems.
 
-# Result: 
+## Result: 
 The various types of Prompts are executed successfully with generated the report.
